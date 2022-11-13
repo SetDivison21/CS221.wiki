@@ -10,7 +10,7 @@ Arnold Portela(CTO)
 ![A](https://user-images.githubusercontent.com/19877423/201539680-4a36bda0-3949-4596-a013-e1d52c9893c9.png)
 
 
-Arnold Portela senior vice president and chief technology officer, leads P.E.T.S Inc’s long-term research program. Through the program’s innovation initiatives, the CTO organization, in collaboration with business and technology leaders across the company, explores emerging technologies, assesses their impact on the company’s business, prototypes and evaluates new concepts, and recommends new strategies and solutions. Burt is also responsible for the company’s industry standards engagements, university collaborations, and technical community programs.
+Arnold Portela senior vice president and chief technology officer, leads P.E.T.S Inc’s long-term research program. Through the program’s innovation initiatives, the CTO organization, in collaboration with business and technology leaders across the company, explores emerging technologies, assesses their impact on the company’s business, prototypes and evaluates new concepts, and recommends new strategies and solutions. Arnold is also responsible for the company’s industry standards engagements, university collaborations, and technical community programs.
 
 Arnold  received his PhD, Master of Science and Bachelor of Science degrees in computer science from the Massachusetts Institute of Technology, where his research focused on cryptography.
 ---------------------------------------------------------------------------------------------------------------
