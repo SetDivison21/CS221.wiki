@@ -6,6 +6,7 @@ Quy Phan is the CEO of P.E.T.S Inc and servers on its board of directors. Quy al
 Quy  earned an MBA from Duke University, where he was a Fuqua Scholar, and a Bachelor of Science degree in Industrial Engineering from Auburn University.
 
 Arnold Portela(CTO)
+
 ![A](https://user-images.githubusercontent.com/19877423/201539680-4a36bda0-3949-4596-a013-e1d52c9893c9.png)
 
 
