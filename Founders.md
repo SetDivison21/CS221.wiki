@@ -22,6 +22,7 @@ Matthew Barron brings more than four decades of experience in finance, strategic
 Matthew holds a Master of Business Administration from the University of Chicago, Booth School of Business and a Bachelor of Science in economics and finance from the University of Hartford.
 --------------------------------------------------------------------------------------------------------------- 
 Timothy Riley(COO)
+
 ![T](https://user-images.githubusercontent.com/19877423/201539737-9a21ae66-97ba-412e-9fba-3ae510a9acb2.png)
 
 Timothy Riley is P.E.T.S Inc’s chief operating officer reporting to CEO Quy Phan. He oversees P.E.T.S Inc’s entire worldwide operation, as well as customer service and support. He leads P.E.T.S Inc’s renowned design team and the software and hardware engineering for the P.E.T.S Pebble.
