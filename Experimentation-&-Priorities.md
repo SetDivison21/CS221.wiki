@@ -1,33 +1,38 @@
-We can cheaply create this prototype by using a 3d printer as the housing and the inside would be a Arduino chip. We would also need to purchase a sim card with 
-data in order for the chip to report its finding back to us. The data on the sim card would provide real-time location data and would be accurate to find the pet. 
-The proximity sensor on the chip would provide the user which direction and how close they are to their pets.
-We would be testing how accurate the product locates a pet and how it reports back to the user. This is our highest priority because if this is not accurate our 
-product would not be able to sell. We would put the product on a dog and let it loose for a couple of hours. We would then use the app on our phone to locate the 
-dog and use its features to locate it. We will make sure that everything works and that if the chip gets wet it will still be functional. 
-
-
-
-
-
+Objective 1
 Successfully launch our new product by the end of Q1
 •	Secure additional funding to advertise product
 •	Maintain constant communication with customer and vendors
 •	Get into Shark Tank
+Experiment: We will produce a working product and record the number of sales at the end of the first quarter. We will then start selling it to clinics and sell them
+in pets speciality stores such as PetSmart and Petco. 
 
-A potential experiment would be: Surveying 500 users of the product and presenting the following questions:
+Objective 2
+Achieve record 2nd quarter revenue growth
+•	Generate $50k in new revenue
+•	Obtain 20% new customer subscription growth
+•	Onboard 100 new clients to carry product
+•	Reduce manufacturing cost by 15%
+Experiment: We will offer discounts to attract customers to obtain the product and would be willing to sell the product at a lost. The money lost in selling the
+product would be made up through revenue using the subscripton based app. 
 
-1.	On a ranking of 1-10 ( 1 worst to 10 the best) how do you rate this product overall
+Objective 3
+Maintaining high customer satisfaction
+•	Collect 70% feedback from new customers per month
+•	Boost customer retention to 99%
+•	Maintain 95% customer satisfaction rate
+Experiment: We will keep track of customer complaints and feedback score for 3 months and then compared the data from month 1 and 2. We will then use the feedback 
+to improve our services going forward.
 
-2.	Would you recommend this product to others ? -yes/no
+Objective 4
+Grow our cooperate business
+•	Hit company global sales target of $75 million in sales
+•	Increase company awareness in 3rd world countries
+Experiment: We will hire a diverse team and have them help us expand out business international. We will seek out the best of the best in the countries we are doing
+business with and make sure that our product gets into consumer hands.
 
-3.	How many times have you used the product in the last 30 days to track your pets?
-  a.	1
-  b.	2
-  c.	3
-  d.	4+ 
-  
-4.	How did you hear about us ?
-  a.	Friends
-  b.	Family
-  c.	Social Media
-  d.	Other
+Objective 5
+Improve Our Website and Grow Conversions
+•	Grow website visitors by 7% every month
+•	Improve conversions on Landing Pages by 10% in Q2
+Experiment: We will keep track of how many vistors vistts our page every month and compare those data from the previous year. We will then figure out how to attract
+more customers by advertising and using social media to get the word out. We will then use all that data to better improved our services.
